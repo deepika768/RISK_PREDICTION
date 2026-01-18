@@ -1,0 +1,6 @@
+pandas
+pyyaml
+requests
+scikit-learn
+great_expectations
+mlflow

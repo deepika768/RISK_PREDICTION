@@ -1,0 +1,5 @@
+dataset:
+  name: lending_club
+  raw_data_path: data/raw
+  file_name: lending_club_loans.csv
+
